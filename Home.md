@@ -1,4 +1,5 @@
 ## http://phonebook.grynco.com.ua:8086/swagger
+It is hosted on my local home PC, just notify me through skype (agrynco) and will switch it on (only in case if it is required)
 
 # Requirements:
 Develop a reusable library in C# to manage phone books for users. **No user interface is required, only an**
