@@ -17,4 +17,4 @@ alphabetical order or by the first or last name of each entry.
 ·         XML documentation of the API is welcome, too
 
 # NOTE: 
-Unfortunately did not have to much time to finish with multithreading. If it is critical - I can spend some time more to finish it...
+**Unfortunately did not have to much time to finish with multithreading. If it is critical - I can spend some time more to finish it...**
