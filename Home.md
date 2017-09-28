@@ -15,6 +15,6 @@ alphabetical order or by the first or last name of each entry.
 ·         Having unit tests in your project is a plus (preferably with NUnit)
 ·         Thread-safety of the library is a nice-to- have feature.
 ·         XML documentation of the API is welcome, too
+
 # NOTE: 
-A short list of the assumptions that you made when designing/implementing the API would be
-great.
+Unfortunately did not have to much time to finish with multithreading. If it is critical - I can spend some time more to finish it...
