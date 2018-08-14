@@ -11,10 +11,10 @@ addition to creating/editing/deleting, the library also needs to support iterati
 alphabetical order or by the first or last name of each entry.
  
 ## Nice-to- do:
-·         You are encouraged to use .NET Framework 3.5 or later
-·         Having unit tests in your project is a plus (preferably with NUnit)
-·         Thread-safety of the library is a nice-to- have feature.
-·         XML documentation of the API is welcome, too
+* You are encouraged to use .NET Framework 3.5 or later
+* Having unit tests in your project is a plus (preferably with NUnit)
+* Thread-safety of the library is a nice-to- have feature.
+* XML documentation of the API is welcome, too
 
 # NOTE: 
 **Unfortunately I did not have to much time to finish with multithreading. If it is critical - I can spend some time more to finish it...**
