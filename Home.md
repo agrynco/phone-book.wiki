@@ -19,4 +19,4 @@ alphabetical order or by the first or last name of each entry.
 # NOTE: 
 **Unfortunately I did not have to much time to finish with multithreading. If it is critical - I can spend some time more to finish it...**
 
-The solution is not finished! Need to add dependency injection...
+## _**The solution is not finished! Need to add dependency injection...**_
