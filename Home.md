@@ -1,4 +1,4 @@
-## http://phonebook.grynco.com.ua:8086/swagger
+## http://grynco.com.ua:8086/swagger/ui/index#/Contacts
 It is hosted on my local home PC, just notify me through skype (agrynco) and will switch it on (only in case if it is required)
 
 # Requirements:
